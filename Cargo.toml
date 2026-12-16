@@ -1,0 +1,8 @@
+[package]
+name = "ara159"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 159 — Braille & Leitura Tátil: alfabeto braille e acessibilidade na leitura, local e privado."
+license = "MIT"
+
+[dependencies]
